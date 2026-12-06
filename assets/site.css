@@ -48,6 +48,7 @@ h1, h2 { font-family: var(--serif); font-weight: 500; line-height: .99; letter-s
 h2 { font-size: clamp(2.2rem, 5vw, 3.75rem); }
 .section-intro h2 { color: var(--accent-dark); }
 .research, .code, .contact { display: grid; grid-template-columns: 1fr 2.2fr; gap: 2.6rem; align-items: start; }
+.research-body > p { margin-bottom: 1.2rem; color: var(--muted); max-width: 39rem; }
 .research-list { padding: 0; margin: 0; list-style: none; }
 .research-list li { font: 600 clamp(1.35rem, 2.25vw, 1.85rem)/1.35 var(--serif); }
 .research-list li + li { border-top: 1px solid var(--rule); padding-top: .7rem; margin-top: .7rem; }
@@ -99,7 +100,7 @@ h3 { font: 600 clamp(1.4rem, 2.3vw, 1.85rem)/1.2 var(--serif); letter-spacing: -
   .masthead nav { gap: .45rem 1.1rem; }
   .hero { grid-template-columns: 1fr; gap: 1.3rem; padding: 2rem 0 2.6rem; }
   .hero h1 { font-size: clamp(2.7rem, 10.7vw, 3.8rem); }
-  .profile-photo { grid-row: 1; width: 9rem; }
+  .profile-photo { width: 9rem; }
   .research, .code, .contact { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
