@@ -56,6 +56,7 @@ h3 { font: 600 clamp(1.4rem, 2.3vw, 1.85rem)/1.2 var(--serif); letter-spacing: -
 .resource p { color: var(--muted); max-width: 39rem; }
 .resource { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.25rem, 3vw, 2.2rem); background: var(--tint); border: 1px solid var(--rule); border-radius: .65rem; }
 .resource p { margin: .65rem 0 1rem; }
+.presentation-list { display: grid; gap: 1rem; min-width: 0; }
 .text-link { color: var(--accent-dark); font-weight: 600; }
 .education { margin: 0; }
 .education div + div { margin-top: 1rem; }
